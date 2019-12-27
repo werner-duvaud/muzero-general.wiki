@@ -1,0 +1,2 @@
+* [Tutorial : How to add a game to MuZero](https://github.com/werner-duvaud/muzero-general/wiki/Tutorial-:-How-to-add-a-game-to-MuZero)
+* [How MuZero works](https://github.com/werner-duvaud/muzero-general/wiki/How-MuZero-works)
