@@ -33,3 +33,5 @@ The `shared storage` holds the latest neural network weights, the `self-play` us
 Those components are launched and managed from the MuZero class in `muzero.py` and the structure of the neural network is defined in `models.py`.
 
 ![graph](https://github.com/werner-duvaud/muzero-general/blob/master/docs/how-it-works-werner-duvaud.png)
+
+See also: [MuZero network summary](https://github.com/werner-duvaud/muzero-general/blob/master/docs/muzero-network-werner-duvaud.png)
