@@ -1,6 +1,6 @@
 This page is dedicated to documenting hyperparameters and gathering advice for tuning them.
 
-Do not hesitate to add your advice. You can also discuss it on the [discord server](https://discord.gg/GB2vwsF).
+Do not hesitate to [add your advice](https://github.com/werner-duvaud/muzero-general/wiki/Hyperparameter-Optimization/_edit). You can also discuss it on the [discord server](https://discord.gg/GB2vwsF).
 
 ## Table of contents
 - [seed](#seed)
