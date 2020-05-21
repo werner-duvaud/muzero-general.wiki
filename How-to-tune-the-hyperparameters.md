@@ -1,3 +1,8 @@
+This page is dedicated to documenting hyperparameters and gathering advice for tuning them.
+
+Do not hesitate to add your advice. You can also discuss it on the [discord server](https://discord.gg/GB2vwsF).
+
+## Table of contents
 - [seed](#seed)
 - [Game](#game)
     + [observation_shape](#observation-shape)
@@ -68,10 +73,7 @@
     + [ratio](#ratio)
 - [visit_softmax_temperature_fn](#visit-softmax-temperature-fn)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-
-### seed
+# seed
 Seed for numpy, torch and the game
 
 
