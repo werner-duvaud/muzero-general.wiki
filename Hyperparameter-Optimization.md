@@ -38,7 +38,7 @@ Do not hesitate to [add your advice](https://github.com/werner-duvaud/muzero-gen
     + [resnet_fc_value_layers](#resnet-fc-value-layers)
     + [resnet_fc_policy_layers](#resnet-fc-policy-layers)
   * [Fully Connected Network](#fully-connected-network)
-    + [encoding_size = 8](#encoding-size---8)
+    + [encoding_size](#encoding-size)
     + [fc_representation_layers](#fc-representation-layers)
     + [fc_dynamics_layers](#fc-dynamics-layers)
     + [fc_reward_layers](#fc-reward-layers)
@@ -141,7 +141,7 @@ Define the hidden layers in the value head of the prediction network
 Define the hidden layers in the policy head of the prediction network
 
 ## Fully Connected Network
-### encoding_size = 8
+### encoding_size
 ### fc_representation_layers
 Define the hidden layers in the representation network
 ### fc_dynamics_layers
