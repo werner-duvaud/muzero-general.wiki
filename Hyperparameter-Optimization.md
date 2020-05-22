@@ -2,6 +2,10 @@ This page is dedicated to documenting hyperparameters and gathering advice for t
 
 Do not hesitate to [add your advice](https://github.com/werner-duvaud/muzero-general/wiki/Hyperparameter-Optimization/_edit). You can also discuss it on the [discord server](https://discord.gg/GB2vwsF).
 
+Here are some references for AlphaZero hyperparameters which are quite similar to those of MuZero:
+* [Lessons from AlphaZero (part 3): Parameter Tweaking](https://medium.com/oracledevs/lessons-from-alphazero-part-3-parameter-tweaking-4dceb78ed1e5)
+* [Lessons From Alpha Zero (part 6) — Hyperparameter Tuning](https://medium.com/oracledevs/lessons-from-alpha-zero-part-6-hyperparameter-tuning-b1cfcbe4ca9a)
+
 ## Table of contents
 - [seed](#seed)
 - [Game](#game)
