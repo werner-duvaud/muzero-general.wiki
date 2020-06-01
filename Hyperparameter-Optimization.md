@@ -196,6 +196,7 @@ Number of self-play games to keep in the replay buffer.
 Number of game moves to keep for every batch element.
 ### td_steps
 Number of steps in the future to take into account for calculating the target value.
+Should be equal to max_moves for board games with a single reward at the end of the game.
 ### use_last_model_value
 Use the last model to provide a fresher, stable n-step value (See paper appendix Reanalyze).
 
