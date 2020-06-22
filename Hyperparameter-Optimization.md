@@ -110,7 +110,7 @@ Number of future moves self-simulated.
 ### discount
 Chronological discount of the reward. Should be set to 1 for board games with a single reward at the end of the game.
 ### temperature_threshold
-Number of moves before dropping temperature to 0 (ie playing according to the max).
+Number of moves before dropping the temperature given by visit_softmax_temperature_fn to 0 (ie selecting the best action). If None, visit_softmax_temperature_fn is used every time.
 
 ## Root prior exploration noise
 ### root_dirichlet_alpha
