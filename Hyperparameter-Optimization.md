@@ -106,7 +106,7 @@ Number of simultaneous threads self-playing to feed the replay buffer.
 ### max_moves
 Maximum number of moves if game is not finished before.
 ### num_simulations
-Number of future moves self-simulated.
+Number of future moves self-simulated, should be higher than the number of actions.
 ### discount
 Chronological discount of the reward. Should be set to 1 for board games with a single reward at the end of the game.
 ### temperature_threshold
