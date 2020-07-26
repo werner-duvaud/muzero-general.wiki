@@ -219,7 +219,7 @@ Number of seconds to wait after each played game.
 ### training_delay
 Number of seconds to wait after each training step.
 ### ratio
-Desired self played games per training step ratio. Equivalent to a synchronous version, training can take much longer. Set it to None to disable it.
+Desired training steps per self played step ratio. Equivalent to a synchronous version, training can take much longer. Set it to None to disable it.
 
 
 # visit_softmax_temperature_fn
