@@ -1,6 +1,7 @@
-This page is dedicated to documenting hyperparameters and gathering advice for tuning them.
+MuZero General has an asynchronous hyperparameter search method. It uses [Nevergrad](https://facebookresearch.github.io/nevergrad/) behind the hood to search the hyperparameter space.
+By default it is optimizing the learning rate and the discount rate. You can edit this parametrization in the `__main__` of [muzero.py](https://github.com/werner-duvaud/muzero-general/blob/master/muzero.py). More details about the parametrization is available [here](https://facebookresearch.github.io/nevergrad/parametrization.html).
 
-Do not hesitate to [add your advice](https://github.com/werner-duvaud/muzero-general/wiki/Hyperparameter-Optimization/_edit). You can also discuss it on the [discord server](https://discord.gg/GB2vwsF).
+This page is dedicated to documenting hyperparameters and gathering advice for tuning them. You can [add your advice](https://github.com/werner-duvaud/muzero-general/wiki/Hyperparameter-Optimization/_edit). You can also discuss it on the [discord server](https://discord.gg/GB2vwsF).
 
 Here are some references for AlphaZero hyperparameters which are quite similar to those of MuZero:
 * [Lessons from AlphaZero (part 3): Parameter Tweaking](https://medium.com/oracledevs/lessons-from-alphazero-part-3-parameter-tweaking-4dceb78ed1e5)
