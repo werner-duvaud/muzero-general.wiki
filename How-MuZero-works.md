@@ -21,7 +21,9 @@ To understand the technical parts, we found the following articles to be interes
 * [Alpha Zero](https://arxiv.org/abs/1712.01815)
 * [ELF Open Go](https://arxiv.org/abs/1902.04522) (Facebook implementation of AlphaZero)
 * [Alpha Go](https://www.nature.com/articles/nature16961)
+* [Value prediction networks](https://arxiv.org/abs/1707.03497)
 * [SimPLe](https://arxiv.org/abs/1903.00374) and [World Models](https://arxiv.org/abs/1803.10122) (recent model based reinforcement learning) 
+* [World Models](https://worldmodels.github.io/)
 
 # Our implementation
 
