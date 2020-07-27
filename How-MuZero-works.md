@@ -27,8 +27,8 @@ To understand the technical parts, we found the following articles to be interes
 
 # Our implementation
 
-This repository is based on the Muzero pseudocode.
-We filled in the missing parts, we used Ray for running pieces of code simultaneously.
+This repository is based on the [MuZero pseudocode](https://arxiv.org/src/1911.08265v2/anc/pseudocode.py).
+We have tried to keep the code well organized and well commented to make it easy to understand how MuZero works. The code works asynchronously (parallel / multi threaded). We have added a version with a fully connected network (MLP) and some tools such as a visualization tool to understand the model ([diagnose_model](https://github.com/werner-duvaud/muzero-general/blob/master/diagnose_model.py)) and a hyperparameter search tool. For other features, please refer to the [readme](https://github.com/werner-duvaud/muzero-general).
 
 ## Structure
 
