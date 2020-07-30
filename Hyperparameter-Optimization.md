@@ -104,10 +104,14 @@ Hard coded agent that MuZero faces to assess his progress in multiplayer games. 
 # Self-Play
 ### num_actors
 Number of simultaneous threads self-playing to feed the replay buffer.
+### selfplay_device
+Select the device to selfplay on: "cuda" for GPU or "cpu"
+### selfplay_num_gpus
+Number of GPUs per actor to use for the selfplay, it can be fractional, don't fortget to take the training worker, the test worker and the other selfplay workers into account. (ex: if you have 1 GPU and num_workers=1 -> selfplay_num_gpus=1/3 because 1/3 for the training, 1/3 for test worker selfplay and 1/3 for this selfplay worker).
 ### max_moves
 Maximum number of moves if game is not finished before.
 ### num_simulations
-Number of future moves self-simulated, should be higher than the number of actions.
+Number of future moves self-simulated.
 ### discount
 Chronological discount of the reward. Should be set to 1 for board games with a single reward at the end of the game.
 ### temperature_threshold
@@ -175,6 +179,8 @@ Number of training steps before using the model for self-playing.
 Scale the value loss to avoid overfitting of the value function, paper recommends 0.25 (See paper appendix Reanalyze).
 ### training_device
 Select the device to train on: "cuda" for GPU or "cpu"
+### training_num_gpus
+Number of GPUs to use for the training, it can be fractional, don't fortget to take the test worker and the selfplay workers into account.
 
 ### optimizer
 "Adam" or "SGD". Paper uses SGD.
