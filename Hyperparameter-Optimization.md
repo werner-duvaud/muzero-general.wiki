@@ -10,6 +10,7 @@ Here are some references for AlphaZero hyperparameters which are quite similar t
 ## Table of contents
 
 - [seed](#seed)
+- [max_num_gpus](#max-num-gpus)
 - [Game](#game)
     + [observation_shape](#observation-shape)
     + [action_space](#action-space)
@@ -20,8 +21,7 @@ Here are some references for AlphaZero hyperparameters which are quite similar t
     + [opponent](#opponent)
 - [Self-Play](#self-play)
     + [num_actors](#num-actors)
-    + [selfplay_device](#selfplay-device)
-    + [selfplay_num_gpus](#selfplay-num-gpus)
+    + [selfplay_on_gpu](#selfplay-on-gpu)
     + [max_moves](#max-moves)
     + [num_simulations](#num-simulations)
     + [discount](#discount)
@@ -58,8 +58,7 @@ Here are some references for AlphaZero hyperparameters which are quite similar t
     + [batch_size](#batch-size)
     + [checkpoint_interval](#checkpoint-interval)
     + [value_loss_weight](#value-loss-weight)
-    + [training_device](#training-device)
-    + [training_num_gpus](#training-num-gpus)
+    + [train_on_gpu](#train-on-gpu)
     + [optimizer](#optimizer)
     + [weight_decay](#weight-decay)
     + [momentum](#momentum)
@@ -70,12 +69,12 @@ Here are some references for AlphaZero hyperparameters which are quite similar t
     + [window_size](#window-size)
     + [num_unroll_steps](#num-unroll-steps)
     + [td_steps](#td-steps)
-    + [use_last_model_value](#use-last-model-value)
-  * [Prioritized Replay (See paper appendix Training)](#prioritized-replay--see-paper-appendix-training-)
     + [PER](#per)
     + [use_max_priority](#use-max-priority)
     + [PER_alpha](#per-alpha)
-    + [PER_beta](#per-beta)
+  * [Reanalyze (See paper appendix Reanalyse)](#reanalyze--see-paper-appendix-reanalyse-)
+    + [use_last_model_value](#use-last-model-value)
+    + [reanalyse_on_gpu](#reanalyse-on-gpu)
 - [Adjust the self play / training ratio to avoid over/underfitting](#adjust-the-self-play---training-ratio-to-avoid-over-underfitting)
     + [self_play_delay](#self-play-delay)
     + [training_delay](#training-delay)
@@ -84,6 +83,8 @@ Here are some references for AlphaZero hyperparameters which are quite similar t
 
 # seed
 Seed for numpy, torch and the game.
+# max_num_gpus
+Fix the maximum number of GPUs to use. By default MuZero uses every GPUs available.
 
 
 
@@ -106,10 +107,8 @@ Hard coded agent that MuZero faces to assess his progress in multiplayer games. 
 # Self-Play
 ### num_actors
 Number of simultaneous threads self-playing to feed the replay buffer.
-### selfplay_device
-Select the device to selfplay on: "cuda" for GPU or "cpu"
-### selfplay_num_gpus
-Number of GPUs per actor to use for the selfplay, it can be fractional, don't fortget to take the training worker, the test worker and the other selfplay workers into account. (ex: if you have 1 GPU and num_workers=1 -> selfplay_num_gpus=1/3 because 1/3 for the training, 1/3 for test worker selfplay and 1/3 for this selfplay worker).
+### selfplay_on_gpu
+True / False. Use the GPUs for the selfplay.
 ### max_moves
 Maximum number of moves if game is not finished before.
 ### num_simulations
@@ -179,10 +178,8 @@ Number of parts of games to train on at each training step.
 Number of training steps before using the model for self-playing.
 ### value_loss_weight
 Scale the value loss to avoid overfitting of the value function, paper recommends 0.25 (See paper appendix Reanalyze).
-### training_device
-Select the device to train on: "cuda" for GPU or "cpu"
-### training_num_gpus
-Number of GPUs to use for the training, it can be fractional, don't fortget to take the test worker and the selfplay workers into account.
+### train_on_gpu
+True / False. Use the GPUs for the training.
 
 ### optimizer
 "Adam" or "SGD". Paper uses SGD.
@@ -208,17 +205,18 @@ Number of game moves to keep for every batch element.
 ### td_steps
 Number of steps in the future to take into account for calculating the target value.
 Should be equal to max_moves for board games with a single reward at the end of the game.
-### use_last_model_value
-Use the last model to provide a fresher, stable n-step value (See paper appendix Reanalyze).
-
-## Prioritized Replay (See paper appendix Training)
 ### PER
-Select in priority the elements in the replay buffer which are unexpected for the network.
+Prioritized Replay (See paper appendix Training). Select in priority the elements in the replay buffer which are unexpected for the network.
 ### use_max_priority
 If False, use the n-step TD error as initial priority. Better for large replay buffer.
 ### PER_alpha
 How much prioritization is used, 0 corresponding to the uniform case, paper suggests 1.
-### PER_beta
+
+## Reanalyze (See paper appendix Reanalyse)
+### use_last_model_value
+Use the last model to provide a fresher, stable n-step value (See paper appendix Reanalyze).
+### reanalyse_on_gpu
+True / False. Use the GPUs for the reanalyse.
 
 
 
