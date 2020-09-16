@@ -84,7 +84,7 @@ Here are some references for AlphaZero hyperparameters which are quite similar t
 # seed
 Seed for numpy, torch and the game.
 # max_num_gpus
-Fix the maximum number of GPUs to use. By default MuZero uses every GPUs available.
+Fix the maximum number of GPUs to use. It's usually faster to use a single GPU (set it to 1) if it has enough memory. None will use every GPUs available.
 
 
 
