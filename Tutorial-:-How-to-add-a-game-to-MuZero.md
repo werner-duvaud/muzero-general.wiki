@@ -8,4 +8,4 @@ We have added explanations about the parameters directly in the [example files](
 
 In the code, all actions are represented by a number. It's the `action_space` parameter. The legal actions are returned by the game as a list with the numbers of the actions authorized for each move.
 
-It is recommanded to adapt `num_actors`, `self_play_delay`, `training_delay` to match the power of your computer.
+It is recommended to adapt `num_actors`, `self_play_delay`, `training_delay` to match the power of your computer.
